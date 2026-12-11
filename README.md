@@ -2,7 +2,7 @@
 
 ### Computer Science Undergraduate | Robotics | IoT | Embedded Systems | Artificial Intelligence
 
-I'm a Computer Science undergraduate passionate about building technology that connects software with the physical world. My interests span robotics, embedded systems, Internet of Things (IoT), artificial intelligence, and computer vision.
+I'm a Computer Science undergraduate passionate about building technology that connects software with the physical world. My interests span robotics, embedded systems, Internet of Things (IoT), artificial intelligence, computer networks and computer vision.
 
 I enjoy exploring new technologies, solving practical problems, collaborating with teams, and transforming ideas into working projects.
 
@@ -25,6 +25,10 @@ I enjoy exploring new technologies, solving practical problems, collaborating wi
 **Programming Languages**
 - C
 - Python
+- JAVA
+- C#
+- Embedded C
+- Kotlin
 
 **Technologies & Domains**
 - Internet of Things (IoT)
@@ -98,7 +102,6 @@ A technology-driven project aimed at connecting food availability with people wh
 
 I'm always interested in collaborating on innovative projects, exploring emerging technologies, and connecting with people who enjoy building meaningful solutions.
 
-- **GitHub:** https://github.com/YOUR_USERNAME
 - **LinkedIn:** www.linkedin.com/in/jerowingeo
 - **Email:** jerowingeo@gmail.com
 
