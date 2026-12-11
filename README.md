@@ -91,12 +91,5 @@ A technology-driven initiative designed to connect food availability with people
 
 ---
 
-## CONNECT
-
-**LinkedIn:** www.linkedin.com/in/jerowingeo
-
-**Email:** jerowingeo@gmail.com
-
----
 
 *Building practical solutions through engineering, experimentation, and continuous learning.*
