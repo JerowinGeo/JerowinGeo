@@ -18,6 +18,21 @@ Interested in solving real-world problems through engineering, collaborative dev
 
 ---
 
+## LEADERSHIP AND PROFESSIONAL ACTIVITIES
+
+**Secretary – Intelligent Systems (IS), Tech Society**
+- Contribute to student-led technical initiatives involving robotics, IoT, embedded systems, and artificial intelligence.
+- Coordinate technical activities and encourage collaborative project development.
+
+**Technical Event Organization**
+- Organized and coordinated technical events, including Hack Hustle 2.0 and Megathon.
+- Contributed to event planning, team coordination, participant engagement, and execution.
+
+**Technical Conference Participation**
+- Presented project work at technical conferences, including ASME-related international conference event.
+
+---
+
 ## TECHNICAL SKILLS
 
 **Programming Languages:** C, Python, C#, JAVA, Embedded C
@@ -52,20 +67,6 @@ A technology-driven initiative designed to connect food availability with people
 
 ---
 
-## LEADERSHIP AND PROFESSIONAL ACTIVITIES
-
-**Secretary – Intelligent Systems (IS), Tech Society**
-- Contribute to student-led technical initiatives involving robotics, IoT, embedded systems, and artificial intelligence.
-- Coordinate technical activities and encourage collaborative project development.
-
-**Technical Event Organization**
-- Organized and coordinated technical events, including Hack Hustle 2.0 and Megathon.
-- Contributed to event planning, team coordination, participant engagement, and execution.
-
-**Technical Conference Participation**
-- Presented project work at technical conferences, including ASME-related international conference event.
-
----
 
 ## AREAS OF INTEREST
 
